@@ -21,3 +21,10 @@ Feel free to submit pull requests with additional resources, design guides, or i
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+# Wall-to-Wall Masjid Carpet
+
+A curated collection of resources, guides, and designs for wall-to-wall masjid carpets.  
+
+🌐 Visit our website: [Mosque Carpet Dubai](https://mosquecarpetdubai.ae)
+
